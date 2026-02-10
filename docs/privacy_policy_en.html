@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - ZATO (Mind Dojo)</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #7f8c8d;
+        }
+        .important {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .contact {
+            background-color: #e7f3ff;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin: 10px 0;
+        }
+        .last-updated {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for ZATO (Mind Dojo)</h1>
+
+    <div class="last-updated">
+        Last Updated: February 7, 2026
+    </div>
+
+    <div class="important">
+        <strong>Important for Parents:</strong> ZATO is a learning app for children aged 5-9 years. We take your child's privacy very seriously and strictly comply with COPPA (Children's Online Privacy Protection Act) and GDPR (General Data Protection Regulation).
+    </div>
+
+    <h2>1. Data Controller</h2>
+    <div class="contact">
+        <strong>ZATO - Mind Dojo</strong><br>
+        AI Consult GmbH<br>
+        [Your Address]<br>
+        Email: support@minddojo.app<br>
+        Website: https://minddojo.app
+    </div>
+
+    <h2>2. What Data Do We Collect?</h2>
+
+    <h3>2.1 Data Stored Locally on the Device</h3>
+    <p>The following data is stored <strong>only on your child's device</strong> and is NOT transmitted to our servers:</p>
+    <ul>
+        <li><strong>User Profile:</strong> Child's first name, age, selected theme (Dragon, Tiger, Panda, Crane)</li>
+        <li><strong>Learning Progress:</strong> Completed exercises, scores, difficulty level</li>
+        <li><strong>Settings:</strong> Language selection (German/English), session limits, sleep hours</li>
+        <li><strong>Parental PIN:</strong> Encrypted storage for access to the parent dashboard</li>
+    </ul>
+
+    <h3>2.2 Data Temporarily Sent to Third-Party Services</h3>
+    <p>To provide learning features, we use the following AI services:</p>
+
+    <h4>OpenAI Vision API (GPT-4V)</h4>
+    <ul>
+        <li><strong>Purpose:</strong> Automatic checking of homework photos</li>
+        <li><strong>Data Transmitted:</strong> Photo of homework (only the worksheet, NO personal data of the child)</li>
+        <li><strong>Storage:</strong> The photo is immediately deleted from the device after analysis. OpenAI stores requests for a maximum of 30 days to improve the service.</li>
+        <li><strong>Privacy Policy:</strong> <a href="https://openai.com/privacy" target="_blank">https://openai.com/privacy</a></li>
+    </ul>
+
+    <h4>Anthropic Claude API</h4>
+    <ul>
+        <li><strong>Purpose:</strong> Socratic Learning Dialog - the ZATO companion asks questions instead of giving direct answers</li>
+        <li><strong>Data Transmitted:</strong> Text-based dialog transcripts (questions and answers between child and ZATO)</li>
+        <li><strong>Storage:</strong> Anthropic does not permanently store conversations. Data is only used to process the request.</li>
+        <li><strong>Privacy Policy:</strong> <a href="https://www.anthropic.com/privacy" target="_blank">https://www.anthropic.com/privacy</a></li>
+    </ul>
+
+    <h4>RevenueCat (In-App Purchases)</h4>
+    <ul>
+        <li><strong>Purpose:</strong> Management of in-app subscriptions (premium features)</li>
+        <li><strong>Data Transmitted:</strong> Anonymous user ID (no personal data), purchase status</li>
+        <li><strong>Storage:</strong> RevenueCat only stores transaction-related data to provide the service</li>
+        <li><strong>Privacy Policy:</strong> <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a></li>
+    </ul>
+
+    <h2>3. How Do We Use the Data?</h2>
+    <ul>
+        <li><strong>Learning Progress:</strong> To provide adaptive exercises tailored to your child's learning level</li>
+        <li><strong>Homework Check:</strong> To provide automatic feedback on mathematical tasks</li>
+        <li><strong>Socratic Dialog:</strong> To help your child understand through targeted questions</li>
+        <li><strong>Parent Dashboard:</strong> To give you insight into your child's learning progress</li>
+    </ul>
+
+    <h2>4. Data Security</h2>
+    <p>We protect your child's data through the following measures:</p>
+    <ul>
+        <li><strong>Local Storage:</strong> All profile data and learning progress is stored only on your device (Isar database)</li>
+        <li><strong>Encryption:</strong> Sensitive data such as the parental PIN is encrypted with flutter_secure_storage</li>
+        <li><strong>HTTPS:</strong> All communication with AI services occurs over secure, encrypted connections</li>
+        <li><strong>Automatic Deletion:</strong> Photos are immediately deleted after analysis. Old learning progress is automatically removed after 90 days</li>
+        <li><strong>No Cloud Storage:</strong> In version 1, there is NO cloud synchronization. All data remains on your device</li>
+    </ul>
+
+    <h2>5. Data Sharing</h2>
+    <p>We do NOT share personal data with third parties, except as described in Section 2.2 (OpenAI, Anthropic, RevenueCat) and only for the purpose of providing app functionality.</p>
+    <p><strong>We NEVER sell children's data.</strong></p>
+
+    <h2>6. Your Rights (GDPR)</h2>
+    <p>As a parent, you have the following rights:</p>
+    <ul>
+        <li><strong>Right to Access:</strong> You can view your child's stored data at any time (via the parent dashboard)</li>
+        <li><strong>Right to Deletion:</strong> You can delete all of your child's data at any time (via Settings → Delete Profile)</li>
+        <li><strong>Right to Data Portability:</strong> You can export the data in a machine-readable format (via Settings → Export Data)</li>
+        <li><strong>Right to Object:</strong> You can object to the use of AI services (then only offline features will be available)</li>
+    </ul>
+
+    <h2>7. Parental Consent (COPPA)</h2>
+    <p>According to COPPA, we require your <strong>express consent</strong> before your child uses ZATO. This consent is obtained when the app is first started.</p>
+    <p>By consenting, you confirm that:</p>
+    <ul>
+        <li>You have read and understood this Privacy Policy</li>
+        <li>You agree to the use of AI services (OpenAI, Anthropic) to provide learning features</li>
+        <li>You monitor your child's use of the app</li>
+    </ul>
+    <p><strong>You can withdraw your consent at any time</strong> by deleting the app or contacting us.</p>
+
+    <h2>8. Session Limits & Child Safety</h2>
+    <p>ZATO includes built-in protective mechanisms:</p>
+    <ul>
+        <li><strong>Daily Session Limits:</strong> You can set the maximum usage time per day</li>
+        <li><strong>Sleep Hours:</strong> The app can be locked during certain hours</li>
+        <li><strong>Parent Dashboard:</strong> PIN-protected area for parents only</li>
+        <li><strong>No Advertising:</strong> ZATO contains no third-party advertising</li>
+        <li><strong>No Social Features:</strong> Children cannot communicate with other users</li>
+    </ul>
+
+    <h2>9. Cookies & Tracking</h2>
+    <p>ZATO uses <strong>NO cookies</strong> and <strong>NO tracking</strong> of children. We do not collect usage statistics, analytics, or advertising IDs.</p>
+
+    <h2>10. Changes to this Privacy Policy</h2>
+    <p>We may occasionally update this Privacy Policy. In case of significant changes, you will be notified via the app and must consent again.</p>
+    <p>The date of the last update can be found at the beginning of this document.</p>
+
+    <h2>11. Contact & Complaints</h2>
+    <div class="contact">
+        <p><strong>For questions or complaints about privacy, contact us:</strong></p>
+        <ul>
+            <li>Email: privacy@minddojo.app</li>
+            <li>Support Email: support@minddojo.app</li>
+            <li>Postal Address: [Your Address]</li>
+        </ul>
+        <p><strong>Supervisory Authority:</strong> You have the right to lodge a complaint with your competent data protection authority.</p>
+    </div>
+
+    <h2>12. Scope</h2>
+    <p>This Privacy Policy applies to the ZATO app (also known as Mind Dojo) on Android and iOS devices.</p>
+    <p>It does NOT apply to external websites accessible via links in the app.</p>
+
+    <hr>
+
+    <div class="important">
+        <strong>Summary for Parents:</strong>
+        <ul>
+            <li>✅ All data is stored locally on your device</li>
+            <li>✅ Photos are only sent to OpenAI for analysis and immediately deleted</li>
+            <li>✅ No personal data of your child is permanently stored</li>
+            <li>✅ No advertising, no tracking, no social features</li>
+            <li>✅ You can delete all data at any time</li>
+            <li>✅ COPPA & GDPR compliant</li>
+        </ul>
+    </div>
+
+    <p style="text-align: center; margin-top: 40px;">
+        <a href="index.html">Back to Overview</a> |
+        <a href="privacy_policy_de.html">Deutsche Version</a> |
+        <a href="terms_en.html">Terms of Service</a>
+    </p>
+
+</body>
+</html>
